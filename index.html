@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-POP: The Global Movement</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        syne: ['Syne', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        kpop: {
+                            blue: '#0066FF',
+                            purple: '#7C3AED',
+                            dark: '#F8FAFC',
+                        }
+                    },
+                    animation: {
+                        'slow-pulse': 'pulse 8s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @layer base {
+            body { @apply bg-kpop-dark text-slate-900 font-outfit overflow-x-hidden; }
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        }
+        .text-gradient {
+            @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-600;
+        }
+        .hero-title {
+            font-family: 'Syne', sans-serif;
+            line-height: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Decorative Elements -->
+    <div class="fixed top-[-10%] right-[-10%] w-[600px] h-[600px] bg-blue-600/20 blur-[120px] rounded-full z-[-1] animate-slow-pulse"></div>
+    <div class="fixed bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-purple-600/20 blur-[100px] rounded-full z-[-1]"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 px-8 py-6 flex justify-between items-center glass border-b-0">
+        <div class="flex items-center gap-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Flag_of_South_Korea.svg" class="w-8 h-auto shadow-sm rounded-sm" alt="Korea Flag">
+            <div class="text-2xl font-black tracking-tighter hero-title text-slate-900">K<span class="text-blue-600">.</span>POP</div>
+        </div>
+        <div class="hidden md:flex space-x-12 text-sm font-semibold uppercase tracking-widest text-slate-500">
+            <a href="#history" class="hover:text-blue-600 transition-colors">History</a>
+            <a href="#stars" class="hover:text-blue-600 transition-colors">Stars</a>
+            <a href="#culture" class="hover:text-blue-600 transition-colors">Culture</a>
+        </div>
+        <button class="px-6 py-2 bg-blue-600 text-white font-bold rounded-full text-sm hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">CONNECT</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden bg-white">
+        <div class="absolute inset-0 z-0">
+            <img src="assets/hero.png" class="w-full h-full object-cover opacity-20 scale-105" alt="K-POP Stage">
+            <div class="absolute inset-0 bg-gradient-to-b from-white/10 via-white/40 to-kpop-dark"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4">
+            <span class="inline-block px-4 py-1 mb-6 border border-blue-500/20 bg-blue-50/50 rounded-full text-blue-600 text-xs font-bold tracking-[0.3em] uppercase animate-pulse">Global Phenomenon</span>
+            <h1 class="hero-title text-7xl md:text-[10rem] font-extrabold mb-8 uppercase tracking-tighter text-slate-900">
+                THE <span class="text-gradient">BEAT</span><br>OF KOREA
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg md:text-xl text-slate-500 font-light mb-12">
+                Discover the evolution of music, fashion, and performance that redefined the global entertainment industry.
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                <a href="#history" class="px-10 py-5 bg-blue-600 text-white rounded-full font-bold text-lg hover:shadow-[0_20px_40px_rgba(37,99,235,0.2)] hover:translate-y-[-2px] transition-all">EXPLORE NOW</a>
+                <a href="#" class="px-10 py-5 glass text-slate-900 rounded-full font-bold text-lg hover:bg-white/80 transition-all">WATCH TRAILER</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- History Section -->
+    <section id="history" class="py-32 px-8 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="hero-title text-5xl font-bold mb-8 uppercase tracking-tight text-slate-900">The <span class="text-blue-600">Journey</span></h2>
+                <p class="text-xl text-slate-600 leading-relaxed mb-8">
+                    K-pop(Korean Popular Music)은 대한민국에서 기원한 글로벌 대중문화 현상입니다. 1990년대 초반 '서태지와 아이들'의 등장으로 시작된 현대적 K-pop은 이제 전 세계 음악 시장의 주류로 자리 잡았습니다.
+                </p>
+                <div class="space-y-8">
+                    <div class="relative pl-12 border-l-2 border-blue-100">
+                        <div class="absolute left-[-9px] top-0 w-4 h-4 rounded-full bg-blue-600 ring-4 ring-blue-50"></div>
+                        <h4 class="font-bold text-xl mb-2 text-slate-900">1990s: 태동기 (1세대)</h4>
+                        <p class="text-slate-500 leading-relaxed">서태지와 아이들이 힙합과 댄스를 결합하며 시작되었습니다. H.O.T., S.E.S. 등 기획사 중심의 아이돌 트레이닝 시스템이 구축되었습니다.</p>
+                    </div>
+                    <div class="relative pl-12 border-l-2 border-blue-100">
+                        <div class="absolute left-[-9px] top-0 w-4 h-4 rounded-full bg-blue-600 ring-4 ring-blue-50"></div>
+                        <h4 class="font-bold text-xl mb-2 text-slate-900">2000s: 해외 진출 (2세대)</h4>
+                        <p class="text-slate-500 leading-relaxed">동방신기, 빅뱅, 소녀시대 등이 아시아 전역에 한류(Hallyu) 열풍을 일으켰습니다. 보아가 일본 시장을 개척하며 글로벌 진출의 기틀을 마련했습니다.</p>
+                    </div>
+                    <div class="relative pl-12 border-l-2 border-blue-100">
+                        <div class="absolute left-[-9px] top-0 w-4 h-4 rounded-full bg-blue-600 ring-4 ring-blue-50"></div>
+                        <h4 class="font-bold text-xl mb-2 text-slate-900">2010s: 글로벌 확장 (3세대)</h4>
+                        <p class="text-slate-500 leading-relaxed">싸이의 '강남스타일'이 유튜브를 강타했고, BTS와 BLACKPINK가 빌보드 차트를 정복하며 K-pop을 주류 팝 시장의 중심으로 끌어올렸습니다.</p>
+                    </div>
+                    <div class="relative pl-12 border-l-2 border-blue-100">
+                        <div class="absolute left-[-9px] top-0 w-4 h-4 rounded-full bg-blue-600 ring-4 ring-blue-50"></div>
+                        <h4 class="font-bold text-xl mb-2 text-slate-900">2020s+: 다양성과 기술 (4세대)</h4>
+                        <p class="text-slate-500 leading-relaxed">NewJeans, IVE 등 4세대 그룹의 활약과 함께 AI, 메타버스 등 첨단 기술이 음악과 결합하며 새로운 형태의 경험을 선사하고 있습니다.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute inset-0 bg-blue-500/10 blur-[120px] z-0"></div>
+                <img src="assets/culture.png" class="relative z-10 rounded-[40px] shadow-2xl border border-white/40" alt="K-Culture">
+                <div class="absolute -bottom-6 -right-6 glass p-6 rounded-3xl shadow-xl z-20 max-w-[200px]">
+                    <p class="text-sm font-bold text-slate-900">Global Sales</p>
+                    <p class="text-3xl font-black text-blue-600">+45%</p>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-widest mt-1">Annual Growth Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stars Grid -->
+    <section id="stars" class="py-32 bg-white">
+        <div class="px-8 max-w-7xl mx-auto text-center mb-20">
+            <h2 class="hero-title text-6xl font-bold uppercase mb-6 text-slate-900">Iconic <span class="text-gradient">Artists</span></h2>
+            <p class="text-slate-500 max-w-xl mx-auto">The pioneers and record-breakers who brought K-POP to every corner of the world.</p>
+        </div>
+        
+        <div class="px-8 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+            <div class="group relative aspect-[4/5] rounded-[30px] overflow-hidden glass border-blue-100 hover:border-blue-500/50 hover:shadow-2xl transition-all">
+                <div class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent z-10"></div>
+                <div class="absolute bottom-0 p-8 z-20 translate-y-4 group-hover:translate-y-0 transition-transform">
+                    <h3 class="text-3xl font-bold mb-2 text-slate-900">BTS</h3>
+                    <p class="text-slate-500 text-sm opacity-0 group-hover:opacity-100 transition-opacity">The 21st Century Pop Icons who redefined music global charts.</p>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center opacity-[0.03] group-hover:opacity-10 transition-opacity">
+                    <span class="text-[10rem] font-black hero-title text-blue-600">BTS</span>
+                </div>
+            </div>
+
+            <div class="group relative aspect-[4/5] rounded-[30px] overflow-hidden glass border-purple-100 hover:border-purple-500/50 hover:shadow-2xl transition-all">
+                <div class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent z-10"></div>
+                <div class="absolute bottom-0 p-8 z-20 translate-y-4 group-hover:translate-y-0 transition-transform">
+                    <h3 class="text-3xl font-bold mb-2 text-purple-600">BLACKPINK</h3>
+                    <p class="text-slate-500 text-sm opacity-0 group-hover:opacity-100 transition-opacity">Breaking records as the biggest girl group in the world.</p>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center opacity-[0.03] group-hover:opacity-10 transition-opacity">
+                    <span class="text-[6rem] font-black hero-title text-purple-600">PINK</span>
+                </div>
+            </div>
+
+            <div class="group relative aspect-[4/5] rounded-[30px] overflow-hidden glass border-blue-50/50 hover:border-blue-400/50 hover:shadow-2xl transition-all">
+                <div class="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent z-10"></div>
+                <div class="absolute bottom-0 p-8 z-20 translate-y-4 group-hover:translate-y-0 transition-transform">
+                    <h3 class="text-3xl font-bold mb-2 text-blue-500">NEWJEANS</h3>
+                    <p class="text-slate-500 text-sm opacity-0 group-hover:opacity-100 transition-opacity">Leading the 4th generation with a fresh, nostalgic sound.</p>
+                </div>
+                <div class="absolute inset-0 flex items-center justify-center opacity-[0.03] group-hover:opacity-10 transition-opacity">
+                    <span class="text-[6rem] font-black hero-title text-blue-600">JEANS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News Section -->
+    <section id="news" class="py-32 px-8 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+            <div>
+                <h2 class="hero-title text-6xl font-bold uppercase tracking-tighter text-slate-900">Latest <span class="text-gradient">Trends</span></h2>
+                <p class="text-slate-500 text-lg mt-4 font-light">Real-time updates from the world of K-POP (April 2026).</p>
+            </div>
+            <a href="#" class="text-blue-600 font-bold border-b-2 border-blue-600 pb-1 hover:text-blue-800 hover:border-blue-800 transition-all uppercase tracking-widest text-sm">View All News</a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-10">
+            <div class="glass p-8 rounded-[40px] hover:translate-y-[-10px] transition-all duration-500">
+                <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10l4 4v10a2 2 0 01-2 2zM7 8h4m-4 4h8m-8 4h8"></path></svg>
+                </div>
+                <span class="text-[10px] font-bold text-blue-500 uppercase tracking-[0.2em]">Record Breaker</span>
+                <h4 class="text-2xl font-bold mt-3 mb-4 text-slate-900 leading-tight">트와이스, 도쿄 국립경기장 해외 걸그룹 최초 입성</h4>
+                <p class="text-slate-500 text-sm leading-relaxed">2026년 4월, 트와이스가 해외 아티스트 최초로 도쿄 국립경기장에서 공연을 개최하며 55만 관객 동원의 대기록을 세웠습니다.</p>
+            </div>
+
+            <div class="glass p-8 rounded-[40px] hover:translate-y-[-10px] transition-all duration-500">
+                <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"></path></svg>
+                </div>
+                <span class="text-[10px] font-bold text-purple-500 uppercase tracking-[0.2em]">Comeback</span>
+                <h4 class="text-2xl font-bold mt-3 mb-4 text-slate-900 leading-tight">빅뱅, 코첼라 20주년 기념 무대 화려한 복귀</h4>
+                <p class="text-slate-500 text-sm leading-relaxed">지드래곤, 태양, 대성 3인조로 구성된 빅뱅이 미국 최대 음악 축제인 '코첼라' 무대에서 전 세계 팬들을 다시 만났습니다.</p>
+            </div>
+
+            <div class="glass p-8 rounded-[40px] hover:translate-y-[-10px] transition-all duration-500">
+                <div class="w-16 h-16 bg-pink-50 rounded-2xl flex items-center justify-center mb-6">
+                    <svg class="w-8 h-8 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                </div>
+                <span class="text-[10px] font-bold text-pink-500 uppercase tracking-[0.2em]">Global Influence</span>
+                <h4 class="text-2xl font-bold mt-3 mb-4 text-slate-900 leading-tight">도쿄 시내 K-pop 팬 40만 명 집결 진풍경</h4>
+                <p class="text-slate-500 text-sm leading-relaxed">동방신기부터 에스파까지 전 세대를 아우르는 K-pop 스타들의 동시 콘서트로 도쿄 시내가 K-pop의 상징이 되었습니다.</p>
+            </div>
+        </div>
+    </section>
+    <footer class="py-20 px-8 border-t border-white/5 text-center">
+        <div class="text-3xl font-black hero-title mb-8">K<span class="text-blue-400">.</span>POP</div>
+        <p class="text-slate-500 text-sm tracking-widest uppercase mb-12">Experience the rhythm. Join the movement.</p>
+        <div class="flex justify-center space-x-8 text-slate-400 mb-12">
+            <a href="#" class="hover:text-blue-400 transition-colors underline-offset-8 underline">Instagram</a>
+            <a href="#" class="hover:text-blue-400 transition-colors underline-offset-8 underline">Twitter</a>
+            <a href="#" class="hover:text-blue-400 transition-colors underline-offset-8 underline">YouTube</a>
+        </div>
+        <p class="text-xs text-slate-600">&copy; 2026 K-POP REDEFINED. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script>
+        // Smooth reveal on scroll
+        const revealElements = document.querySelectorAll('#history, #stars, .grid > div');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => {
+            el.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-1000');
+            revealObserver.observe(el);
+        });
+    </script>
+</body>
+</html>
